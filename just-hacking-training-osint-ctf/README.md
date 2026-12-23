@@ -112,7 +112,7 @@ It returned a creation date of `1996-09-23`, registrar `MarkMonitor Inc.`, redac
 
 ![Live WHOIS output for batman.com](assets/domain-before-dc-whois.png)
 
-*Note: Live WHOIS doesn't show the previous owner, and no follow-up historical lookup screenshot was saved for this one.*
+**Answer:** `Warnerbros`
 
 ---
 
